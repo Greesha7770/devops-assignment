@@ -70,6 +70,10 @@ devops-assignment/
 
 ├── README.md
 
+├── AWS\_DEPLOYMENT.md
+
+├── LINUX\_NETWORK\_TROUBLESHOOTING.md
+
 │
 
 ├── .github/
@@ -89,8 +93,7 @@ devops-assignment/
 &#x20;   └── service.yaml
 
 ```
-
-
+  
 
 \## 1. Flask Application
 
@@ -410,9 +413,17 @@ This assignment helped me understand the basic DevOps workflow, from writing app
 
 
 
+
+
+
 \## GitHub Repository
 
 
 
 \[devops-assignment](https://github.com/Greesha7770/devops-assignment)
+
+
+
+
+
 
