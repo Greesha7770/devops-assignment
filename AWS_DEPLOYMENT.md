@@ -184,3 +184,64 @@ The Flask application was running successfully on my EC2 instance. I was able to
 
 This helped me understand how to store a Docker image in Amazon ECR, access it from EC2, and run the application using Docker.
 
+
+\## Application Verification
+
+
+
+After deploying my Flask application on the AWS EC2 instance using Docker and Amazon ECR, I tested both application endpoints.
+
+
+
+\### Home Endpoint
+
+
+
+URL: http://13.127.104.52/
+
+
+
+Response:
+
+
+
+```json
+
+{
+
+&#x20; "message": "Hello from AWS ECR Deployment",
+
+&#x20; "status": "Application is running"
+
+}
+
+```
+
+
+
+\### Health Endpoint
+
+
+
+URL: http://13.127.104.52/health
+
+
+
+Response:
+
+
+
+```json
+
+{
+
+&#x20; "status": "healthy"
+
+}
+
+```
+
+
+
+Both endpoints returned the expected responses. This confirmed that my Flask application was running successfully on the EC2 instance and was accessible through its public IP address.
+
